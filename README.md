@@ -1,11 +1,13 @@
 # csapp-bomb-lab
-Phase	คำตอบ
-1	    Border relations with Canada have never been better.
-2	    1 2 4 8 16 32
-3	    1 311
-4	    7 0
-5	    ionefg
-6	    4 3 2 1 6 5
+ 
+| Phase | คำตอบ |
+|---|---|
+| 1 | `Border relations with Canada have never been better.` |
+| 2 | `1 2 4 8 16 32` |
+| 3 | `1 311` |
+| 4 | `7 0` |
+| 5 | `ionefg` |
+| 6 | `4 3 2 1 6 5` |
 
 setup
 ```bash
